@@ -1,6 +1,11 @@
-import './APP.css'
+import WelcomeMessage from "./components/WelcomeMessage"
+
 const APP = () => {
-  return <section>Hello</section>
+  return (
+    <>
+      <WelcomeMessage/>
+    </>
+  )
 }
 
 export default APP
